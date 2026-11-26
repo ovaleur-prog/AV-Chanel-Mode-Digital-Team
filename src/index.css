@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #000000;
+  --color-paper: #ffffff;
+  --color-graphite: #262626;
+  --color-stone: #777777;
+  --color-mist: #f2f2f2;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  --font-serif: "Didot", "Bodoni 72", "Times New Roman", Georgia, serif;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: #000; color: #000; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+.eyebrow { font-size: 13px; letter-spacing: .32em; text-transform: uppercase; }
+.display { font-family: var(--font-serif); font-weight: 400; letter-spacing: .02em; line-height: 1.05; }
+.title { text-transform: uppercase; letter-spacing: .14em; font-weight: 400; line-height: 1.15; }
+.hatch { background-image: repeating-linear-gradient(45deg, #000 0 1px, transparent 1px 7px); }
+.dots { background-image: radial-gradient(#000 1px, transparent 1.2px); background-size: 7px 7px; }
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.slide-enter { animation: enter 380ms ease-out both; }
+@keyframes enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

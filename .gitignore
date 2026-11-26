@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+.DS_Store
+references-local/
+*.pptx
+*.msg
+*.eml
+# Documents de travail internes (ne jamais versionner ni publier)
+0*_*.md
